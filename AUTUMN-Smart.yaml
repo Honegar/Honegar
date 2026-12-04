@@ -1,6 +1,6 @@
 proxy-providers:
   Airport1:
-    url: "ht0bd6fa"
+    url: "hta"
     type: http
     interval: 86400
     health-check:
@@ -67,8 +67,8 @@ proxy-groups:
     include-all: true
     filter: "^(?!.*(AI Route|直连|拒绝)).*$"
     url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 100
+    interval: 60
+    tolerance: 50
     max-failed-times: 2
     strategy: sticky-sessions
 
