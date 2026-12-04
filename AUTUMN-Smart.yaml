@@ -1,6 +1,6 @@
 proxy-providers:
   Airport1:
-    url: "htt6fa"
+    url: "htt80bd6fa"
     type: http
     interval: 86400
     health-check:
@@ -9,6 +9,16 @@ proxy-providers:
       interval: 300
     proxy: 直连
       
+  Airport2:
+    type: http
+    url: "httd0612a"
+    interval: 86400
+    health-check:
+      enable: true
+      url: "https://www.gstatic.com/generate_204"
+      interval: 300
+    proxy: 直连
+
 proxies:
     - {name: 直连, type: direct}
 
@@ -17,6 +27,9 @@ allow-lan: true
 bind-address: "*"
 ipv6: false
 log-level: warning
+
+tcp-concurrent: true
+unified-delay: true
 
 dns:
   enable: true
@@ -59,6 +72,7 @@ dns:
       
     "geosite:geolocation-!cn":
       - https://cloudflare-dns.com/dns-query
+      - https://dns.google/dns-query
       
 proxy-groups:
   - name: 自动测速
@@ -66,8 +80,8 @@ proxy-groups:
     include-all: true
     filter: "^(?!.*(AI Route|直连|拒绝)).*$"
     url: "https://www.gstatic.com/generate_204"
-    interval: 60
-    tolerance: 50
+    interval: 300
+    tolerance: 100
     max-failed-times: 2
     strategy: sticky-sessions
 
