@@ -74,7 +74,7 @@ proxy-groups:
     filter: "^(?!.*(AI Route|直连|拒绝)).*$"
     url: "https://www.gstatic.com/generate_204"
     interval: 300
-    tolerance: 100
+    tolerance: 50
     max-failed-times: 2
     strategy: sticky-sessions
 
@@ -84,7 +84,7 @@ proxy-groups:
     filter: ".*AI Route.*"
     url: "http://cp.cloudflare.com/generate_204"
     interval: 300
-    tolerance: 100
+    tolerance: 50
     max-failed-times: 2
     strategy: sticky-sessions
 
