@@ -22,12 +22,9 @@ proxy-providers:
 proxies:
     - {name: 直连, type: direct}
 
-port: 7890
 allow-lan: true
 bind-address: "*"
-ipv6: false
 log-level: warning
-
 tcp-concurrent: true
 unified-delay: true
 
@@ -46,7 +43,6 @@ dns:
     - "localhost.ptlogin2.qq.com"
     - "+.msftconnecttest.com"
     - "+.msftncsi.com"
-    - "+.srv.nintendo.net"
     - "+.stun.*.*"
     - "+.stun.*.*.*"
 
