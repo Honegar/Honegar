@@ -73,8 +73,8 @@ proxy-groups:
     include-all: true
     filter: "^(?!.*(AI Route|直连|拒绝)).*$"
     url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 100
+    interval: 180
+    tolerance: 50
     lazy: true
 
   - name: AI-优选
@@ -83,8 +83,8 @@ proxy-groups:
       - Airport1
     filter: ".*AI Route.*"
     url: "http://cp.cloudflare.com/generate_204"
-    interval: 300
-    tolerance: 100
+    interval: 180
+    tolerance: 50
     lazy: true
 
 rule-providers:
