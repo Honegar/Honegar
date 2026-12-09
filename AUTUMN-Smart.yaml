@@ -22,9 +22,6 @@ proxy-providers:
 proxies:
     - {name: 直连, type: direct}
 
-allow-lan: true
-bind-address: "*"
-log-level: warning
 tcp-concurrent: true
 unified-delay: true
 
