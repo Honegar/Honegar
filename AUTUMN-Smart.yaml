@@ -11,7 +11,7 @@ proxy-providers:
       
   Airport2:
     type: http
-    url: "httd0612a"
+    url: "ht12a"
     interval: 86400
     health-check:
       enable: true
@@ -80,7 +80,7 @@ proxy-groups:
 
   - name: AI-优选
     type: smart
-    use: [Airport1]
+    include-all: true
     filter: ".*AI Route.*"
     url: "http://cp.cloudflare.com/generate_204"
     interval: 300
