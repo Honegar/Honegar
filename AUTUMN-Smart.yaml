@@ -1,6 +1,6 @@
 proxy-providers:
   Airport1:
-    url: "htt80bd6fa"
+    url: "h6fa"
     type: http
     interval: 86400
     health-check:
